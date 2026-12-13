@@ -1,0 +1,35 @@
+.map-spread{position:relative;background:#fff}
+.map-spread .head{position:absolute;left:27pt;top:30pt;width:541pt;color:var(--blue)}
+.map-spread .total{font:700 10pt/1.3 Montserrat;margin-top:12pt}
+.map-spread svg.world{position:absolute;left:0;top:0;width:1224pt;height:792pt}
+.lbl{font:600 6.2pt Montserrat;font-size:6.2px;text-anchor:middle;dominant-baseline:central;fill:#12263d}
+.lbl.out{paint-order:stroke;stroke:#fff;stroke-width:2px;stroke-linejoin:round}
+.lbl.inv{fill:#fff}
+.legend{position:absolute;left:27pt;bottom:62pt;color:var(--ink)}
+.legend p{font:700 8pt/1 Montserrat;margin-bottom:7pt}
+.legend ul{display:flex;list-style:none;gap:2pt}
+.legend li{font:600 7.5pt/1 Montserrat;width:46pt}
+.legend i{display:block;height:9pt;margin-bottom:4pt}
+.legend .none{background:var(--no-data)}
+.side{position:absolute;right:20pt;top:112pt;bottom:50pt;width:212pt;border-left:.6pt solid var(--ink);padding-left:9pt}
+.side ul{list-style:none;column-count:2;column-gap:8pt;column-fill:auto;height:100%}
+.side.short ul{column-count:1}
+.side li{display:grid;grid-template-columns:24pt 1fr;gap:6pt;align-items:center;break-inside:avoid;padding-bottom:var(--gap,4pt);font:500 8pt/1.15 Montserrat;color:#1d2b3a}
+.side b{font:700 7.5pt/13pt Montserrat;text-align:center;color:#fff;border-radius:2pt}
+.side b.h1,.side b.h2{color:#0a1f38}.side b.off{background:none;color:var(--ink);box-shadow:inset 0 0 0 .6pt var(--ink)}
+.mapnote{position:absolute;left:645pt;width:320pt;bottom:50pt;font-size:7.5pt;line-height:1.25;font-style:italic;color:var(--ink)}
+.map-spread .sample{position:absolute;left:400pt;bottom:62pt}
+.map-spread .foot.l{left:27pt}.map-spread .foot.name{left:657pt;border-top:.5pt solid var(--blue);padding-top:5pt;width:150pt;bottom:20pt}.map-spread .foot.no{right:27pt}
+.map-spread h1{text-wrap:balance}
+.lead{stroke:#12263d;stroke-width:.6}.lead.halo{stroke:#fff;stroke-width:1.8}
+
+/* one landscape letter page */
+.map-spread.wide .head{left:30pt;top:26pt;width:520pt}.map-spread.wide h1{font-size:28pt;white-space:nowrap}.map-spread.wide .total{margin-top:7pt}
+.map-spread.wide svg.world{width:792pt;height:612pt}.wide .land{stroke-width:.35}
+.map-spread.wide .legend{left:30pt;bottom:62pt}
+.map-spread.wide .named{position:absolute;left:330pt;bottom:62pt;width:200pt;font-size:7.5pt;font-style:italic;color:var(--ink)}
+.map-spread.wide .side{right:24pt;top:28pt;bottom:40pt;width:202pt}
+.map-spread.wide .side.many li{font-size:7pt;line-height:1.05;grid-template-columns:22pt 1fr;gap:5pt}.map-spread.wide .side.many b{font-size:6.8pt;line-height:10.5pt}
+.map-spread.wide .mapnote{left:30pt;width:500pt;bottom:38pt;font-size:7pt}
+.map-spread.wide .sample{left:330pt;bottom:82pt;font-size:8pt;padding:4pt 6pt}
+.map-spread.wide .foot{bottom:18pt}.map-spread.wide .foot.l{left:30pt;right:auto}.map-spread.wide .foot.no{right:24pt;left:auto}.map-spread.wide .foot.name{width:auto;min-width:120pt;bottom:18pt}.map-spread.wide .foot.name.no{text-align:right}

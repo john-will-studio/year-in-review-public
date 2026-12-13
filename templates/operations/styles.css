@@ -1,0 +1,62 @@
+/* LIST PAGES */
+.list{background:var(--blue);color:var(--white);padding:30pt 44pt 0 27pt}
+.intro{font:700 10pt/1.28 Montserrat;margin:20pt 70pt 0 0}
+.footnote{position:absolute;left:27pt;bottom:32pt;width:420pt;font-size:8pt;line-height:1.3}
+.ops{position:absolute;left:27pt;right:44pt;top:var(--ops-top,190pt);bottom:64pt;display:flex;flex-direction:column;list-style:none}
+.op{flex:1 1 0;min-height:0;max-height:46pt;display:grid;grid-template-columns:22pt 46pt 1fr;align-items:center;border-top:.4pt solid rgba(255,255,255,.35)}
+.op .n{font:700 12pt/1 Montserrat}
+.op .d{font:600 8pt/1 Montserrat;text-transform:uppercase;letter-spacing:.03em}
+.op .t{font:700 9pt/1.2 Montserrat}
+.op .loc{font-weight:500}
+.op .s{font-size:9pt;line-height:1.2;margin-top:1pt}
+.dense .op .t{font-size:8pt}.dense .op .s{font-size:8pt}.dense .op .n{font-size:10pt}
+
+/* Start and end dates, or ongoing */
+.op .d span{white-space:nowrap}
+.op .live{font-size:6.5pt;background:#fff;color:var(--blue);border-radius:6pt;padding:1.5pt 5pt;letter-spacing:.04em}
+
+/* Timeline style */
+.timeline .op{border:0;grid-template-columns:50pt 30pt 1fr;position:relative}
+.timeline .op .d{order:-1;text-align:right;padding-right:8pt}
+.timeline.ends .op{grid-template-columns:62pt 30pt 1fr}
+.timeline.ends .op .d{display:flex;flex-direction:column;align-items:flex-end;gap:3pt;font-size:7.5pt}
+.timeline .op .n{justify-self:center;width:19pt;height:19pt;border-radius:50%;display:grid;place-items:center;font-size:8pt;border:1pt solid #fff;background:var(--blue);position:relative;z-index:1}
+.timeline .op.hi .n{background:#fff;color:var(--blue)}
+.timeline .op::before{content:'';position:absolute;left:65pt;top:0;bottom:0;border-left:1pt solid rgba(255,255,255,.55)}
+.timeline.ends .op::before{left:77pt}
+.timeline .op:first-child::before,.months+.op::before{top:50%!important}.timeline .op:last-child::before{bottom:50%}
+.timeline .op .x{padding-left:8pt}
+
+/* Bars showing when in the year each operation ran */
+.timeline.bars .op{grid-template-columns:62pt 30pt 1fr 224pt}
+.bars .x{padding-right:10pt}
+.months{position:absolute;right:0;top:-11pt;width:224pt;height:11pt}
+.months b{position:absolute;top:0;transform:translateX(-50%);font:600 7pt/1 Montserrat}
+.grid{position:absolute;left:0;right:0;top:11pt}
+.grid i{position:absolute;top:0;height:100%;width:.5pt;margin-left:-.25pt;background:#3f78bb}.grid i.q{background:#9dbbdf}
+.track{position:relative;height:100%}
+.track i{position:absolute;top:calc(50% - 3pt);height:6pt;background:#fff}
+.track .dot{width:6pt;margin-left:-3pt;border-radius:50%}
+/* pointed end: carries on past the edge of the year */
+.track .after{clip-path:polygon(0 0,calc(100% - 4pt) 0,100% 50%,calc(100% - 4pt) 100%,0 100%)}
+.track .before{clip-path:polygon(4pt 0,100% 0,100% 100%,4pt 100%,0 50%)}
+.track .before.after{clip-path:polygon(4pt 0,calc(100% - 4pt) 0,100% 50%,calc(100% - 4pt) 100%,4pt 100%,0 50%)}
+
+/* RIGHT */
+.right{padding:30pt 27pt 0 45pt}
+.right h1{color:var(--blue)}
+.tiles{position:absolute;left:45pt;right:27pt;top:112pt;bottom:50pt;display:grid;gap:11pt}
+.tiles.six{grid-template:repeat(3,1fr)/repeat(2,1fr)}
+.tile{position:relative;overflow:hidden;background:var(--blue-dark);color:#fff}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(5,25,52,.72),rgba(5,25,52,.12) 42%,rgba(5,25,52,.08) 58%,rgba(5,25,52,.62))}
+.tile .num{position:absolute;z-index:1;left:-2pt;bottom:-9pt;font:700 54pt/1.1 Montserrat;letter-spacing:-.05em}
+.tile .txt{position:absolute;z-index:1;left:11pt;right:11pt;top:12pt}
+.tile .tt{font:700 10pt/1.12 Montserrat;text-transform:uppercase}
+.tile .dt{font:600 7.5pt/1 Montserrat;margin-top:5pt}
+.tile .r{position:absolute;z-index:1;right:11pt;bottom:11pt;left:84pt;text-align:right;font:600 8.5pt/1.2 Montserrat}
+.ph{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(150deg,#6d9dd3,#2a64a8)}
+.ph svg{width:44pt;opacity:.55}
+.right .foot.name{left:45pt;border-top:.5pt solid var(--blue);padding-top:5pt;width:150pt;bottom:20pt}
+.right .foot.no{right:27pt}
+.list .foot{color:#fff;left:27pt;bottom:18pt}

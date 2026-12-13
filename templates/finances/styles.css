@@ -1,0 +1,33 @@
+.finances{background:#fff;color:#1d2b3a}
+.finances .l{position:absolute;left:30pt;top:38pt;width:350pt}
+.finances .r{position:absolute;right:30pt;top:38pt;width:176pt;display:flex;flex-direction:column;gap:18pt}
+.finances .tbl{margin-bottom:24pt}
+.finances table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:8.5pt;line-height:1.2}
+.finances col.v{width:54pt}.finances col.p{width:46pt}
+.finances th{text-align:left;font-weight:400;padding:0 6pt 0 0}
+.finances td{text-align:right;padding:0 4pt;white-space:nowrap;font-variant-numeric:tabular-nums}
+.finances tbody tr:not(.gap){height:16pt}
+.finances h2{font:600 11pt/1.15 Montserrat;color:var(--blue)}
+.finances .y{font:600 11pt/1.15 Montserrat;vertical-align:bottom}.finances .cur{color:var(--blue)}
+.finances .units td{font-size:6.5pt;font-style:italic;padding:4pt 4pt 5pt}
+.finances .now{background:#e6eef8;color:var(--blue)}
+.finances .strong th,.finances .strong td,.finances .total th,.finances .total td{font-weight:700}
+.finances .head th{font-weight:700;font-style:italic}
+.finances tbody .total{height:24pt!important;border-top:1pt solid #b9c4d0}
+.finances .small{height:7pt}.finances .big{height:9pt}
+.finances sup{font-size:.65em;line-height:0}
+.finances .callout{display:inline-block;border:.7pt solid var(--ink);padding:6pt 8pt;font-size:8pt;font-weight:700}
+.finances .prose{font-size:8.7pt;line-height:1.32}
+.finances .prose p,.finances .prose ol{margin-bottom:6pt}
+.finances ol{list-style:lower-alpha;padding-left:13pt}.finances ol li{margin-bottom:2pt}
+.donut div{position:relative;width:150pt;margin:0 auto}
+.donut svg{display:block;width:100%}.donut path{stroke:#fff;stroke-width:2}
+.donut div p{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font:700 8pt/1.3 Montserrat;padding:0 34pt}
+.donut ul{list-style:none;margin-top:9pt}
+.donut li{display:grid;grid-template-columns:9pt 1fr auto;gap:6pt;align-items:center;font-size:8.5pt;line-height:1.2;margin-bottom:4pt}
+.donut i{height:9pt}
+.finances .notes{position:absolute;left:30pt;width:350pt;bottom:46pt;font-size:7.2pt;line-height:1.22}
+.finances .notes p{display:grid;grid-template-columns:6pt 1fr;margin-top:3pt}.finances .notes sup{line-height:1.6}.finances .notes b{color:var(--blue)}
+.finances .sample{position:absolute;right:30pt;bottom:42pt;font-size:8pt;padding:4pt 6pt}
+.finances .foot{bottom:20pt}.finances .foot.in{left:30pt}.finances .foot.out{right:30pt}
+.finances .foot.name{border-top:.5pt solid var(--blue);padding-top:5pt;min-width:120pt}.finances .foot.out.name{text-align:right}

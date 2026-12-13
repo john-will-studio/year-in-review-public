@@ -1,0 +1,19 @@
+.tempo{position:relative;background:#fff;color:#1d2b3a}
+.tempo header{position:absolute;left:27pt;right:27pt;top:30pt;display:grid;grid-template-columns:1fr 500pt;gap:40pt;align-items:end}
+.tempo h1{color:var(--blue);border:0;padding:0;text-wrap:balance}
+.tempo .sum{font:500 10pt/1.4 Montserrat;padding-bottom:6pt}
+.tempo .plot{position:absolute;left:27pt;top:146pt;width:1170pt;border-top:.6pt solid var(--blue);padding-top:12pt}
+.tempo .plot svg{margin-top:8pt}
+.tempo .facts{position:absolute;left:27pt;right:27pt;top:628pt;display:grid;grid-template-columns:repeat(3,1fr);gap:30pt;list-style:none}
+.tempo .facts li{font:500 9.5pt/1.35 Montserrat;border-top:2pt solid var(--blue);padding-top:8pt}
+.tempo .facts b{display:block;font:700 30pt/1.1 Montserrat;color:var(--blue);letter-spacing:-.02em}
+.tempo .fine{position:absolute;left:27pt;bottom:42pt;font-size:8pt;font-style:italic;color:var(--ink)}
+.tempo .sample{position:absolute;right:27pt;bottom:44pt}
+.tempo .foot.l{left:27pt}.tempo .foot.name{left:657pt;border-top:.5pt solid var(--blue);padding-top:5pt;width:150pt;bottom:20pt}.tempo .foot.no{right:27pt}
+
+/* one landscape letter page */
+.tempo.wide header{left:30pt;right:30pt;top:26pt;display:block}.tempo.wide h1{font-size:28pt;white-space:nowrap}.tempo.wide .sum{margin-top:6pt;padding:0;font-size:9pt;line-height:1.35}
+.tempo.wide .plot{left:30pt;width:732pt;top:112pt;padding-top:9pt}.tempo.wide .plot svg{margin-top:5pt}
+.tempo.wide .facts{left:30pt;right:30pt;top:478pt;gap:24pt}.tempo.wide .facts li{font-size:8.5pt;padding-top:6pt}.tempo.wide .facts b{font-size:24pt}
+.tempo.wide .fine{left:30pt;bottom:36pt;font-size:7.5pt}.tempo.wide .sample{right:30pt;top:28pt;bottom:auto;font-size:8pt;padding:4pt 6pt}
+.tempo.wide .foot{bottom:18pt}.tempo.wide .foot.l{left:30pt;right:auto}.tempo.wide .foot.no{right:30pt;left:auto}.tempo.wide .foot.name{width:auto;min-width:120pt;bottom:18pt}.tempo.wide .foot.name.no{text-align:right}

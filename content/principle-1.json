@@ -1,0 +1,39 @@
+{
+  "title": "[Principle 1]",
+  "tagline": "[What this principle means here, in one line.]",
+  "hero": "tickets-serviced",
+  "supporting": [
+    "accesses-granted",
+    "median-ticket-hours"
+  ],
+  "story": [
+    "[What drove these numbers this year. Two or three sentences.]",
+    "[One specific example that brings it to life, with the team involved. Two or three sentences.]"
+  ],
+  "chart": {
+    "title": "Tickets serviced by month",
+    "type": "months",
+    "metric": "tickets-serviced",
+    "months": [
+      590,
+      610,
+      640,
+      655,
+      690,
+      702,
+      748,
+      861,
+      790,
+      765,
+      731,
+      630
+    ],
+    "sample": true
+  },
+  "photo": {
+    "image": "",
+    "alt": "[Describe the photo]",
+    "focus": "50% 50%",
+    "caption": "[What is happening in the photo, where and when.]"
+  }
+}

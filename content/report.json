@@ -1,0 +1,35 @@
+{
+  "year": 2026,
+  "reportName": "[Organization] Year in Review 2026",
+  "firstPage": 1,
+  "pages": [
+    "contents",
+    "operations",
+    "tempo",
+    {
+      "name": "principle-1",
+      "template": "pillar",
+      "content": "content/principle-1.json"
+    },
+    {
+      "name": "principle-2",
+      "template": "pillar",
+      "content": "content/principle-2.json"
+    },
+    "map",
+    {
+      "name": "principle-3",
+      "template": "pillar",
+      "content": "content/principle-3.json"
+    },
+    {
+      "name": "principle-4",
+      "template": "pillar",
+      "content": "content/principle-4.json"
+    },
+    "about"
+  ],
+  "standalone": [
+    "placemat"
+  ]
+}

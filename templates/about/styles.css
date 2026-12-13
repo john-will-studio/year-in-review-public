@@ -1,0 +1,10 @@
+.about .pic img,.about .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.about .ph{display:grid;place-items:center;color:#fff;font:600 12pt Montserrat;background:linear-gradient(160deg,#6d9dd3,#2a64a8)}
+.about .pic::after{content:'';position:absolute;inset:0 0 auto;height:130pt;background:linear-gradient(rgba(5,25,52,.6),transparent)}
+.about .cap{position:absolute;z-index:1;left:27pt;top:36pt;width:205pt;color:#fff;font-size:8pt;line-height:1.25}
+.about .cap i{display:block}
+.about .who{background:var(--blue);color:#fff;padding:30pt 27pt 0 45pt}
+.about .names{position:absolute;left:45pt;right:70pt;top:124pt;bottom:40pt;overflow:hidden;line-height:1.38}
+.about .names section{margin-bottom:1.35em}
+.about h2{font:600 1.05em/1.3 Montserrat;margin-bottom:.2em}
+.about .names span{white-space:nowrap}

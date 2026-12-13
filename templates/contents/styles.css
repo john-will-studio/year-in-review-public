@@ -1,0 +1,30 @@
+.contents{background:#fff;color:var(--ink)}
+.contents .bar{position:absolute;left:40pt;right:40pt;top:20pt;height:20pt;border-bottom:.5pt solid #bcbec0;display:flex;justify-content:flex-end;align-items:center;padding-bottom:4pt}
+.contents .bar img{height:15pt;width:auto}.contents .bar span{font:700 8pt/1 Montserrat;color:var(--blue-dark);text-transform:uppercase;letter-spacing:.04em}
+.contents h1{position:absolute;left:48pt;right:40pt;bottom:618pt;font-weight:400;line-height:1.15;letter-spacing:-.045em;white-space:nowrap;color:var(--blue);border:0;padding:0}
+.contents .sub{position:absolute;left:50pt;top:176pt;font:700 12.5pt/1 Montserrat;letter-spacing:.06em;text-transform:uppercase;color:var(--blue-dark)}
+.contents ol{position:absolute;left:50pt;right:58pt;top:223pt;bottom:56pt;display:flex;flex-direction:column;list-style:none}
+.contents li{flex:1 1 0;max-height:20pt;display:flex;justify-content:space-between;align-items:center;gap:12pt;border-bottom:.5pt solid #e3e7ec;font:400 9.5pt/1.2 Montserrat;padding-right:10pt}
+.contents li.in{padding-left:18pt}
+.contents li span{white-space:nowrap;min-width:0}.contents li b{font-weight:400}
+.contents .base{position:absolute;left:40pt;right:40pt;bottom:24pt;border-top:.5pt solid #bcbec0;padding-top:8pt;text-align:right;font:700 6pt/1 Montserrat;letter-spacing:.06em;text-transform:uppercase;color:#7d838a}
+.contents .base i{font-style:normal;margin:0 5pt}
+
+/* "words" version: words scattered behind the page */
+.contents .cloud{position:absolute;inset:0;width:100%;height:100%}
+.contents .cloud text{font-family:Montserrat;font-weight:700}
+.cloud .c1{fill:#0f55a8}.cloud .c2{fill:#86b6e6}.cloud .c3{fill:#c3d7ee}.cloud .c4{fill:#5592d3}.cloud .pale{fill:#eaf1f9}
+.contents.words li{border-color:#c9d6e5}
+
+/* "cover" version: logo, theme on a band of color, contents below */
+.cover .brand{position:absolute;left:48pt;right:48pt;top:22pt;height:88pt;display:flex;align-items:center}
+.cover .brand img{width:260pt;height:88pt;object-fit:contain;object-position:left center}.cover .brand span{font:700 20pt/1.15 Montserrat;color:var(--blue-dark);min-width:0}
+.cover .panel{position:absolute;left:0;right:0;top:132pt;height:330pt;background:var(--blue);color:#fff;overflow:hidden}
+.cover .yr{position:absolute;right:-8pt;top:-34pt;font:700 190pt/1.2 Montserrat;letter-spacing:-.05em;color:#2566b5}
+.cover .name{position:absolute;left:48pt;right:48pt;bottom:40pt}
+.cover h1{position:static;font-weight:700;line-height:1.08;letter-spacing:-.03em;color:#fff}.cover h1.two{white-space:normal;text-wrap:balance}
+.cover .sub{position:static;margin-top:12pt;font-size:13pt;letter-spacing:.08em;color:#fff}
+.cover ol{top:490pt;left:48pt;right:48pt;bottom:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:column;column-gap:36pt}
+.cover li{max-height:none;min-width:0;border-bottom:.75pt solid #c9d6e5;font-size:10.5pt;font-weight:500;color:#1d2b3a;padding-right:0}.cover li b{font-size:13pt;font-weight:700;color:var(--blue)}
+.cover ol.tight li{font-size:8.5pt}.cover ol.tight li b{font-size:9.5pt}
+.cover .base{left:48pt;right:48pt;border:0;color:#5d646c}

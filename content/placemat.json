@@ -1,0 +1,54 @@
+{
+  "title": "[Theme of the year]",
+  "subtitle": "Year in review {year}",
+  "summary": "[One or two sentences that sum up the year.]",
+  "words": [
+    "[Principle 1]",
+    "[Principle 2]",
+    "[Principle 3]",
+    "[Principle 4]",
+    "[Principle 5]",
+    "[Principle 6]"
+  ],
+  "chartTitle": "Correspondence and operations",
+  "pillars": [
+    {
+      "title": "[Principle 1]",
+      "hero": "tickets-serviced",
+      "supporting": [
+        "accesses-granted",
+        "median-ticket-hours"
+      ]
+    },
+    {
+      "title": "[Principle 2]",
+      "hero": "countries",
+      "supporting": [
+        "continents",
+        "messages-sent",
+        "man-hours",
+        "vehicle-hours",
+        "current-accesses"
+      ]
+    },
+    {
+      "title": "[Principle 3]",
+      "hero": "tools-fielded",
+      "supporting": [
+        "tools-developed",
+        "unique-users",
+        "page-visits"
+      ]
+    },
+    {
+      "title": "[Principle 4]",
+      "hero": "travelers",
+      "supporting": [
+        "inbound-chains",
+        "travel-organized",
+        "onboarded",
+        "awards"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "[Principle 4]",
+  "tagline": "[What this principle means here, in one line.]",
+  "hero": "travelers",
+  "supporting": [
+    "inbound-chains",
+    "travel-organized",
+    "onboarded",
+    "awards"
+  ],
+  "story": [
+    "[What drove these numbers this year. Two or three sentences.]",
+    "[One specific example that brings it to life, with the team involved. Two or three sentences.]"
+  ],
+  "chart": {
+    "title": "Trips organized by month",
+    "type": "months",
+    "metric": "travel-organized",
+    "months": [
+      22,
+      25,
+      31,
+      34,
+      38,
+      41,
+      45,
+      52,
+      39,
+      33,
+      26,
+      16
+    ],
+    "sample": true
+  },
+  "photo": {
+    "image": "",
+    "alt": "[Describe the photo]",
+    "focus": "50% 50%",
+    "caption": "[What is happening in the photo, where and when.]"
+  }
+}

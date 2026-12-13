@@ -1,0 +1,191 @@
+{
+  "sampleData": true,
+  "title": "Countries in our correspondence",
+  "summary": "",
+  "unit": {
+    "one": "email chain",
+    "many": "email chains"
+  },
+  "legendTitle": "Email chains mentioning each country",
+  "note": "The map and place names do not reflect any position on the legal status of any country or territory.",
+  "listOrder": "name",
+  "countries": [
+    {
+      "country": "Kenya",
+      "count": 918
+    },
+    {
+      "country": "Ethiopia",
+      "count": 693
+    },
+    {
+      "country": "Nigeria",
+      "count": 585
+    },
+    {
+      "country": "Uganda",
+      "count": 471
+    },
+    {
+      "country": "Mali",
+      "count": 334
+    },
+    {
+      "country": "Chad",
+      "count": 261
+    },
+    {
+      "country": "Sudan",
+      "count": 779
+    },
+    {
+      "country": "Niger",
+      "count": 233
+    },
+    {
+      "country": "South Africa",
+      "count": 174
+    },
+    {
+      "country": "Mozambique",
+      "count": 412
+    },
+    {
+      "country": "Madagascar",
+      "count": 134
+    },
+    {
+      "country": "Senegal",
+      "count": 99
+    },
+    {
+      "country": "Egypt",
+      "count": 206
+    },
+    {
+      "country": "Morocco",
+      "count": 64
+    },
+    {
+      "country": "Jordan",
+      "count": 305
+    },
+    {
+      "country": "Lebanon",
+      "count": 378
+    },
+    {
+      "country": "Iraq",
+      "count": 241
+    },
+    {
+      "country": "Ukraine",
+      "count": 524
+    },
+    {
+      "country": "Poland",
+      "count": 130
+    },
+    {
+      "country": "Greece",
+      "count": 149
+    },
+    {
+      "country": "United Kingdom",
+      "count": 55
+    },
+    {
+      "country": "Germany",
+      "count": 95
+    },
+    {
+      "country": "Haiti",
+      "count": 486
+    },
+    {
+      "country": "Jamaica",
+      "count": 87
+    },
+    {
+      "country": "Mexico",
+      "count": 279
+    },
+    {
+      "country": "Guatemala",
+      "count": 197
+    },
+    {
+      "country": "Colombia",
+      "count": 358
+    },
+    {
+      "country": "Peru",
+      "count": 134
+    },
+    {
+      "country": "Brazil",
+      "count": 249
+    },
+    {
+      "country": "United States",
+      "count": 164
+    },
+    {
+      "country": "India",
+      "count": 326
+    },
+    {
+      "country": "Bangladesh",
+      "count": 455
+    },
+    {
+      "country": "Nepal",
+      "count": 202
+    },
+    {
+      "country": "Myanmar",
+      "count": 288
+    },
+    {
+      "country": "Indonesia",
+      "count": 236
+    },
+    {
+      "country": "Philippines",
+      "count": 386
+    },
+    {
+      "country": "Papua New Guinea",
+      "count": 82
+    },
+    {
+      "country": "Australia",
+      "count": 65
+    },
+    {
+      "country": "Japan",
+      "count": 38
+    },
+    {
+      "country": "Fiji",
+      "count": 101
+    },
+    {
+      "country": "Kazakhstan",
+      "count": 37
+    },
+    {
+      "country": "Canada",
+      "count": 48
+    },
+    {
+      "country": "Rwanda",
+      "count": 162
+    },
+    {
+      "country": "Democratic Republic of Congo",
+      "count": 658
+    }
+  ],
+  "showTotal": false
+}

@@ -1,0 +1,51 @@
+{
+  "layout": "cover",
+  "words": [
+    "[Principle 1]",
+    "[Principle 2]",
+    "[Principle 3]",
+    "[Principle 4]",
+    "[Principle 5]",
+    "[Principle 6]"
+  ],
+  "title": "[Theme of the year]",
+  "subtitle": "Year in review {year}",
+  "organization": "[Organization]",
+  "logo": {
+    "image": ""
+  },
+  "entries": [
+    {
+      "title": "Our Year in Operations",
+      "page": "operations"
+    },
+    {
+      "title": "Correspondence and Operations",
+      "page": "tempo"
+    },
+    {
+      "title": "[Principle 1]",
+      "page": "principle-1"
+    },
+    {
+      "title": "[Principle 2]",
+      "page": "principle-2"
+    },
+    {
+      "title": "Countries in Our Correspondence",
+      "page": "map"
+    },
+    {
+      "title": "[Principle 3]",
+      "page": "principle-3"
+    },
+    {
+      "title": "[Principle 4]",
+      "page": "principle-4"
+    },
+    {
+      "title": "About",
+      "page": "about"
+    }
+  ]
+}

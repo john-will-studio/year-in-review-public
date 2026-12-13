@@ -1,0 +1,207 @@
+{
+  "title": "Overview of operations",
+  "sampleData": true,
+  "left": {
+    "title": "Largest country operations",
+    "icon": "globe",
+    "charts": [
+      {
+        "title": "By spending",
+        "prefix": "$",
+        "suffix": " million",
+        "overallTotal": 158,
+        "note": "Our operations in these {count} countries cost {total}, **{share} of all operations spending in {year}**.",
+        "rows": [
+          {
+            "name": "Kenya",
+            "value": 14.2
+          },
+          {
+            "name": "Sudan",
+            "value": 13.1
+          },
+          {
+            "name": "Ethiopia",
+            "value": 11.8
+          },
+          {
+            "name": "Democratic Republic of Congo",
+            "value": 10.4
+          },
+          {
+            "name": "Nigeria",
+            "value": 9.1
+          },
+          {
+            "name": "Ukraine",
+            "value": 8.7
+          },
+          {
+            "name": "Haiti",
+            "value": 7.2
+          },
+          {
+            "name": "Uganda",
+            "value": 6.9
+          },
+          {
+            "name": "Bangladesh",
+            "value": 6.1
+          },
+          {
+            "name": "Mozambique",
+            "value": 5.5
+          }
+        ],
+        "decimals": 1
+      },
+      {
+        "title": "By number of staff",
+        "footnote": "**[Staff numbers]** [say how staff were counted].",
+        "rows": [
+          {
+            "name": "Ethiopia",
+            "value": 412
+          },
+          {
+            "name": "Democratic Republic of Congo",
+            "value": 388
+          },
+          {
+            "name": "Nigeria",
+            "value": 361
+          },
+          {
+            "name": "Ukraine",
+            "value": 320
+          },
+          {
+            "name": "Haiti",
+            "value": 294
+          },
+          {
+            "name": "Uganda",
+            "value": 251
+          },
+          {
+            "name": "Bangladesh",
+            "value": 233
+          },
+          {
+            "name": "Mozambique",
+            "value": 208
+          },
+          {
+            "name": "Kenya",
+            "value": 190
+          },
+          {
+            "name": "Sudan",
+            "value": 176
+          }
+        ]
+      },
+      {
+        "title": "By number of people reached",
+        "footnote": "**[People reached]** [say how people were counted].",
+        "rows": [
+          {
+            "name": "Sudan",
+            "value": 228100
+          },
+          {
+            "name": "Ethiopia",
+            "value": 194300
+          },
+          {
+            "name": "Democratic Republic of Congo",
+            "value": 143900
+          },
+          {
+            "name": "Nigeria",
+            "value": 142100
+          },
+          {
+            "name": "Ukraine",
+            "value": 91900
+          },
+          {
+            "name": "Haiti",
+            "value": 89600
+          },
+          {
+            "name": "Uganda",
+            "value": 81500
+          },
+          {
+            "name": "Bangladesh",
+            "value": 78700
+          },
+          {
+            "name": "Mozambique",
+            "value": 66300
+          },
+          {
+            "name": "Kenya",
+            "value": 58600
+          }
+        ]
+      }
+    ]
+  },
+  "photo": {
+    "image": "",
+    "alt": "[Describe the photo]",
+    "focus": "50% 50%",
+    "caption": "[What is happening in the photo. Place, month and year.]",
+    "credit": "[Photographer]"
+  },
+  "right": [
+    {
+      "title": "Operation locations",
+      "icon": "pin",
+      "unit": "No. of operations",
+      "rows": [
+        {
+          "name": "Africa",
+          "value": 159
+        },
+        {
+          "name": "Asia",
+          "value": 74
+        },
+        {
+          "name": "Americas",
+          "value": 50
+        },
+        {
+          "name": "Europe",
+          "value": 24
+        },
+        {
+          "name": "Oceania",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "title": "Context of operations",
+      "icon": "layers",
+      "unit": "No. of operations",
+      "rows": [
+        {
+          "name": "[Context one]",
+          "value": 129
+        },
+        {
+          "name": "[Context two]",
+          "value": 96
+        },
+        {
+          "name": "[Context three]",
+          "value": 87
+        }
+      ]
+    }
+  ]
+}

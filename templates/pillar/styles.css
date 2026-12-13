@@ -1,0 +1,40 @@
+.pillar{background:#fff;color:#1d2b3a}
+.pillar .band{position:absolute;inset:0 0 auto;height:286pt;background:var(--blue);color:#fff;padding:30pt 36pt}
+.pillar .tagline{font:600 11pt/1.35 Montserrat;margin-top:12pt;max-width:430pt}
+.pillar .hero{position:absolute;left:36pt;right:36pt;bottom:20pt}
+.pillar .hero b{display:block;font:700 92pt/1 Montserrat;letter-spacing:-.045em;white-space:nowrap}
+.pillar .hero p{font:600 13pt/1.3 Montserrat;margin-top:2pt}
+.pillar em{display:inline-block;font:600 6.5pt/1 Montserrat;letter-spacing:.05em;text-transform:uppercase;color:var(--blue);background:#e3edf8;border-radius:6pt;padding:3pt 6pt;margin:5pt 5pt 0 0}
+.pillar .hero em{margin-left:8pt;vertical-align:middle;margin-top:0}
+.pillar em.sug{color:#b3261e;background:#fbe9e7}
+.pillar .nums{position:absolute;left:36pt;right:36pt;top:306pt;display:grid;gap:16pt 22pt;list-style:none}
+.pillar .n2{grid-template-columns:1fr 1fr}.pillar .n3{grid-template-columns:repeat(3,1fr)}
+.pillar .nums li{border-top:1.6pt solid var(--blue);padding-top:8pt}
+.pillar .nums b{display:block;font:700 27pt/1.1 Montserrat;letter-spacing:-.025em;color:var(--blue);white-space:nowrap}
+.pillar .nums p{font:500 9pt/1.3 Montserrat;margin-top:2pt}
+.pillar .story{position:absolute;left:36pt;right:36pt;bottom:66pt;display:grid;grid-template-columns:1fr 1fr;gap:22pt}
+.pillar .story.wide{display:block}.pillar .story.wide .words{column-count:2;column-gap:22pt}
+.pillar .t p{font-size:10.5pt;line-height:1.4;margin-bottom:8pt}
+.pillar figure{display:flex;flex-direction:column;min-height:0}
+.pillar figure img,.pillar .ph{flex:1;min-height:0;width:100%;object-fit:cover}
+.pillar .ph{display:grid;place-items:center;color:#fff;font:600 10pt Montserrat;background:linear-gradient(150deg,#6d9dd3,#2a64a8)}
+.pillar figcaption{font-size:7.5pt;font-style:italic;margin-top:5pt}
+.pillar .sample{position:absolute;left:36pt;bottom:40pt;font-size:8pt;padding:4pt 6pt}
+.pillar .foot{bottom:20pt}.pillar .foot.in{left:36pt}.pillar .foot.out{right:36pt}
+.pillar .foot.name{border-top:.5pt solid var(--blue);padding-top:5pt;min-width:120pt}.pillar .foot.out.name{text-align:right}
+
+/* chart: under the story beside a photo, or across the page when there is no photo */
+.pillar .charted .t{display:flex;flex-direction:column;min-height:0}.pillar .charted .words{flex:none}.pillar .charted.wide .t{height:100%}
+.pillar .charted.wide .words p{break-inside:avoid}
+.pillar .chart{flex:1 1 0;min-height:112pt;max-height:190pt;margin-top:auto;border-top:.6pt solid #c3d7ee;padding-top:8pt;display:flex;flex-direction:column;overflow:hidden}
+.pillar .wide .chart{max-height:330pt;margin-top:8pt;padding-top:12pt}
+.pillar .chart h2{flex:none;font:700 9.5pt/1.2 Montserrat;color:var(--blue-dark);margin-bottom:6pt;white-space:nowrap}.pillar .wide .chart h2{font-size:12pt;margin-bottom:10pt}
+.chart .cols{flex:1;min-height:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:4pt}.wide .chart .cols{column-gap:10pt}
+.cols>div{display:flex;flex-direction:column;min-height:0}.cols .up{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:.6pt solid #4d555e;position:relative}
+.cols .up i{display:block;background:#86b6e6;border-radius:2.5pt 2.5pt 0 0;flex:none}.cols .up i.top{background:var(--blue)}
+.cols .up b{flex:none;font:600 6pt/1.4 Montserrat;text-align:center;color:#1d2b3a;margin:0 -3pt 1pt;white-space:nowrap}.wide .cols .up b{font-size:8.5pt}
+.cols span{flex:none;font:500 6pt/1.35 Montserrat;text-align:center;padding-top:3pt}.wide .cols span{font-size:8.5pt;padding-top:6pt}
+.chart .bars{flex:1;min-height:0;display:grid;grid-template-columns:78pt minmax(0,1fr);grid-auto-rows:minmax(0,1fr);align-items:center;column-gap:8pt}.wide .chart .bars{grid-template-columns:112pt minmax(0,1fr)}
+.bars span{font:500 7.2pt/1.35 Montserrat}.wide .bars span{font-size:9.5pt}
+.bars div{display:flex;align-items:center;gap:5pt;height:62%;max-height:22pt;min-width:0}.bars i{display:block;height:100%;min-width:1.5pt;background:var(--blue);border-radius:0 2.5pt 2.5pt 0}
+.bars b{font:700 7.2pt/1.35 Montserrat}.wide .bars b{font-size:9.5pt}

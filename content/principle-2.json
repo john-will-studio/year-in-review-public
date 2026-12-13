@@ -1,0 +1,26 @@
+{
+  "title": "[Principle 2]",
+  "tagline": "[What this principle means here, in one line.]",
+  "hero": "countries",
+  "supporting": [
+    "continents",
+    "messages-sent",
+    "man-hours",
+    "vehicle-hours",
+    "current-accesses"
+  ],
+  "story": [
+    "[What drove these numbers this year. Two or three sentences.]",
+    "[One specific example that brings it to life, with the team involved. Two or three sentences.]"
+  ],
+  "chart": {
+    "title": "Country mentions by continent",
+    "type": "continents"
+  },
+  "photo": {
+    "image": "",
+    "alt": "[Describe the photo]",
+    "focus": "50% 50%",
+    "caption": "[What is happening in the photo, where and when.]"
+  }
+}

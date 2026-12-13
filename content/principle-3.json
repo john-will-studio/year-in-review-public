@@ -1,0 +1,48 @@
+{
+  "title": "[Principle 3]",
+  "tagline": "[What this principle means here, in one line.]",
+  "hero": "tools-fielded",
+  "supporting": [
+    "tools-developed",
+    "unique-users",
+    "page-visits"
+  ],
+  "story": [
+    "[What drove these numbers this year. Two or three sentences.]",
+    "[One specific example that brings it to life, with the team involved. Two or three sentences.]"
+  ],
+  "chart": {
+    "title": "Page visits by tool",
+    "type": "parts",
+    "metric": "page-visits",
+    "parts": [
+      {
+        "name": "[Tool A]",
+        "value": 15200
+      },
+      {
+        "name": "[Tool B]",
+        "value": 11900
+      },
+      {
+        "name": "[Tool C]",
+        "value": 8700
+      },
+      {
+        "name": "[Tool D]",
+        "value": 6400
+      },
+      {
+        "name": "All others",
+        "value": 6100
+      }
+    ],
+    "sample": true
+  },
+  "photo": {
+    "image": "",
+    "alt": "[Describe the photo]",
+    "focus": "50% 50%",
+    "caption": "[What is happening in the photo, where and when.]"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "sampleData": true,
+  "metrics": {
+    "tickets-serviced": {
+      "label": "Tickets serviced",
+      "value": 8412,
+      "team": "Operations team",
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "accesses-granted": {
+      "label": "Accesses granted",
+      "value": 1286,
+      "team": "Security team",
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "median-ticket-hours": {
+      "label": "Median hours to resolve a ticket",
+      "value": 3.2,
+      "team": "Operations team",
+      "source": "[Where this number comes from]",
+      "decimals": 1,
+      "suggested": true,
+      "sample": true
+    },
+    "countries": {
+      "label": "Countries in our correspondence",
+      "source": "[Where this number comes from]",
+      "from": "map.countries"
+    },
+    "continents": {
+      "label": "Continents in our correspondence",
+      "source": "[Where this number comes from]",
+      "from": "map.continents"
+    },
+    "messages-sent": {
+      "label": "Messages sent",
+      "source": "[Where this number comes from]",
+      "from": "activity.total"
+    },
+    "man-hours": {
+      "label": "Man-hours",
+      "value": 214600,
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "vehicle-hours": {
+      "label": "Vehicle hours driven",
+      "value": 5870,
+      "team": "Admin team",
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "current-accesses": {
+      "label": "Current accesses",
+      "value": 942,
+      "team": "Security team",
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "tools-fielded": {
+      "label": "AI-assisted tools fielded",
+      "value": 14,
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "tools-developed": {
+      "label": "AI-assisted tools developed",
+      "value": 23,
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "unique-users": {
+      "label": "Unique users",
+      "value": 1175,
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "page-visits": {
+      "label": "Page visits",
+      "value": 48300,
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "travelers": {
+      "label": "Travelers",
+      "value": 318,
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "inbound-chains": {
+      "label": "Inbound email chains engaged",
+      "value": 21740,
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "travel-organized": {
+      "label": "Trips organized",
+      "value": 402,
+      "team": "Admin team",
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "onboarded": {
+      "label": "Employees onboarded",
+      "value": 64,
+      "team": "Admin team",
+      "source": "[Where this number comes from]",
+      "sample": true
+    },
+    "awards": {
+      "label": "Awards issued",
+      "value": 87,
+      "team": "Admin team",
+      "source": "[Where this number comes from]",
+      "sample": true
+    }
+  }
+}
